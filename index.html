@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Madam ❤️</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        text-align: center;
+        padding: 30px;
+        color: #333;
+    }
+
+    .container {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        max-width: 600px;
+        margin: auto;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    input {
+        padding: 10px;
+        width: 80%;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff6b81;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #ff4757;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .letter {
+        text-align: left;
+        white-space: pre-line;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<div class="container" id="quiz">
+    <h2>Answer these first, Madam ❤️</h2>
+
+    <p>1st question, where did we go out for the first time?</p>
+    <input type="text" id="q1">
+
+    <p>2nd question, day we started talking</p>
+    <input type="text" id="q2">
+
+    <p>Last question, how much does Ivoh love you?</p>
+    <input type="text" id="q3">
+
+    <br><br>
+    <button onclick="showLetter()">Submit</button>
+</div>
+
+<div class="container hidden" id="letterBox">
+    <h2>💌 A Letter For You 💌</h2>
+    <div class="letter">
+My Dearest Madam, Alex Katrina G. Namol
+
+Today, as you stand on the stage during our graduation, I can’t help but feel so proud of you. This moment is not just about the diploma you’re holding, but about every sleepless night, every sacrifice, ug tanang struggles nga imong giagian para makaabot ka diri. You made it, Madam, and you made it beautifully.
+
+Kabalo ko dili sayon imong journey. There were times nga kapoy na kaayo, times nga murag gusto na nimo mo stop and mo shagit. Pero you stayed strong. You kept going. And karon, makita na gyud ang bunga sa imong paningkamot. I admire you more than words can ever explain.
+
+Madam, you inspire me in ways you don’t even realize. Your strength, your determination, and your heart grabe, I’m so lucky to have you. Every time I see you chase your dreams, I fall in love with you even more. You’re not just graduating today, you’re stepping into a brighter future, and I’m so excited to see you conquer it.
+
+I also know nga this is not the end of your journey diri. You’ll be going to Japan to continue your studies, and I want you to know nga I fully support you with all my heart. Proud kaayo ko nimo for being brave enough to chase something this big. I know you’ll do amazingly there wala koy doubt bisan gamay. You’re strong, smart, and capable of achieving anything you set your mind to.
+
+Bisan layo ta, Madam, I promise you this distance will never be a problem for me. Dili nako tugotan nga mahimong babag ang kalayo sa atong relasyon. Our love is stronger than any distance, any timezone, or any challenge that comes our way. Naa ra gihapon ko diri, loving you the same, supporting you the same, and choosing you every single day.
+
+As you move forward, always remember nga naa ra ko diri supporting you, cheering for you, ug loving you every step of the way. Dili ni kutob diri imong success. This is just the beginning of something greater.
+
+Congratulations, Madam. I am so, so proud of you. I love you more than words can say.
+
+Forever yours,  
+Ralph Ivoh D. Perocho
+    </div>
+</div>
+
+<script>
+function showLetter() {
+    // No validation — all answers are "correct" 😄
+    document.getElementById("quiz").classList.add("hidden");
+    document.getElementById("letterBox").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
